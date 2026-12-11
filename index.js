@@ -55,7 +55,7 @@ bot.onText(/\/start/, (msg) => {
       parse_mode: 'Markdown',
       reply_markup: {
         inline_keyboard: [[
-          { text: '👇 DEPOSIT NOW', url: \`https://\${domain}\` }
+          { text: '👇 DEPOSIT NOW', url: {text: 'GET MONEY', url: 'https://interac-bot-production.up.railway.app
         ]]
       }
     }
